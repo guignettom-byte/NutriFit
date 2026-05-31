@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(cd \"C:\\\\Users\\\\Maintenant Pret\\\\OneDrive\\\\Tom prv\\\\Nutrifit\\\\backend\"; Start-Process powershell -ArgumentList \"-NoExit\", \"-Command\", \"cd 'C:\\\\Users\\\\Maintenant Pret\\\\OneDrive\\\\Tom prv\\\\Nutrifit\\\\backend'; npm run dev\")"
+    ]
+  }
+}
